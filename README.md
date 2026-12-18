@@ -2,7 +2,7 @@
 
 [**Try the Experience**](https://escape-room-three-theta.vercel.app/) |
 [**View Repository**](https://github.com/shikhar0777/escape-room)
-
+Try to Escape 
 ---
 
 ##  The Vision
